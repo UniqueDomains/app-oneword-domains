@@ -4,9 +4,9 @@
 
 1,000 real .app one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [92,820 names on .app](https://unique.domains/tld/app); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [92,889 names on .app](https://unique.domains/tld/app); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-43,630 one-word .app names are free to register today. Cheapest first year $5.60 at Dynadot, renewal $14.50 there. 94 .app sales in the last 12 months, median $1,387.
+43,722 one-word .app names are free to register today. Cheapest first year $5.60 at Dynadot, renewal $14.50 there. 94 .app sales in the last 12 months, median $1,387.
 
 Live page: [unique.domains/tld/app](https://unique.domains/tld/app?utm_source=github&utm_medium=referral&utm_campaign=repo_app_oneword_domains&utm_content=top_tld_page)
 
@@ -32,26 +32,26 @@ The first 20 rows of the file, in the file's order.
 
 | domain           | status    | purchase_price | renewal_price | attractiveness | demand | length |
 | ---------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
-| chear.app        | available | $10.98         | $22.98        | high           | low    | 5      |
+| chear.app        | available | $8.48          | $14.69        | high           | low    | 5      |
 | trisyllabic.app  | available | $10.99         | $16.99        | high           | low    | 11     |
 | plodded.app      | available | —              | —             | high           | high   | 7      |
-| grampa.app       | available | $10.98         | $22.98        | high           | low    | 6      |
+| grampa.app       | available | $10.99         | $16.99        | high           | low    | 6      |
 | undermine.app    | available | $10.99         | $16.99        | high           | low    | 9      |
-| symbolise.app    | available | $7.99          | $19.99        | high           | low    | 9      |
+| symbolise.app    | available | $8.48          | $14.69        | high           | low    | 9      |
 | agnomen.app      | available | $10.99         | $16.99        | high           | low    | 7      |
-| trumpeting.app   | available | $8.48          | $14.69        | high           | low    | 10     |
-| rhomboid.app     | available | $6.98          | $22.98        | high           | low    | 8      |
-| disembark.app    | available | $8.20          | $14.20        | high           | low    | 9      |
+| trumpeting.app   | available | $10.99         | $16.99        | high           | low    | 10     |
+| rhomboid.app     | available | $10.99         | $16.99        | high           | low    | 8      |
+| fan.app          | resell    | —              | —             | high           | medium | 3      |
+| disembark.app    | available | $8.48          | $14.69        | high           | low    | 9      |
 | egregious.app    | available | $8.48          | $14.69        | high           | low    | 9      |
-| briny.app        | available | $8.48          | $14.69        | high           | low    | 5      |
+| briny.app        | available | $10.99         | $16.99        | high           | low    | 5      |
 | vhdl.app         | available | $8.20          | $14.20        | high           | low    | 4      |
-| dualski.app      | available | $19.50         | —             | high           | low    | 7      |
+| dualski.app      | available | $8.48          | $14.69        | high           | low    | 7      |
 | kimonolike.app   | available | —              | —             | high           | high   | 10     |
 | antiparticle.app | available | $10.99         | $16.99        | high           | low    | 12     |
 | centroids.app    | available | —              | —             | medium         | low    | 9      |
 | groundsheets.app | available | —              | —             | medium         | low    | 12     |
 | autotomic.app    | available | $8.48          | $14.69        | high           | low    | 9      |
-| rejoicement.app  | available | $8.48          | $14.69        | high           | low    | 11     |
 
 ## What is in the data
 
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 23,355 names in the live list today.
+- The files hold 1,000 rows of the 24,214 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
