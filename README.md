@@ -1,22 +1,22 @@
-# 49,922 Available One-Word .app Domains
+# 52,126 Available One-Word .app Domains
 
-49,922 one-word .app names are free to register today, from $7.48 the first year at Namecheap. Renewal there $22.98, three times the first year. 94 .app sales in the last 12 months, median $1,387.
+52,126 one-word .app names are free to register today, from $7.99 the first year at GoDaddy. Renewal there $19.99, three times the first year. 97 .app sales in the last 12 months, median $1,488.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/app?utm_source=github&utm_medium=referral&utm_campaign=repo_app_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 49,922 names at unique.domains/tld/app](https://unique.domains/tld/app?utm_source=github&utm_medium=referral&utm_campaign=repo_app_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/app-oneword-domains/raw/main/app.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/app-oneword-domains/raw/main/app.json) • [.com list (4,549 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (42,615 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (19,453)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/app-oneword-domains/stargazers)
+**[See all 52,126 names at unique.domains/tld/app](https://unique.domains/tld/app?utm_source=github&utm_medium=referral&utm_campaign=repo_app_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/app-oneword-domains/raw/main/app.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/app-oneword-domains/raw/main/app.json) • [.com list (5,194 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (44,891 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/app-oneword-domains/stargazers)
 
 **How many one-word .app domains are still available?**
 
-49,922 of the 102,868 .app names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+52,126 of the 105,314 .app names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .app domain cost?**
 
-Namecheap is the cheapest first year today at $7.48, and renews at $22.98.
+GoDaddy is the cheapest first year today at $7.99, and renews at $19.99.
 
 **What do .app domains sell for?**
 
-94 .app sales in the last 12 months, median $1,387.
+97 .app sales in the last 12 months, median $1,488.
 
 ## Download
 
@@ -46,13 +46,10 @@ The first 20 names of the file in alphabetical order.
 | abiogenetically.app | available | —              | —             | high   | 15     |
 | abounded.app        | available | —              | —             | low    | 8      |
 | absorbents.app      | available | —              | —             | low    | 10     |
-| academics.app       | resell    | —              | —             | low    | 9      |
-| acaridae.app        | available | $8.48          | $14.69        | low    | 8      |
 | accountableness.app | available | $8.20          | $14.20        | low    | 15     |
 | accourts.app        | available | —              | —             | low    | 8      |
 | acinetiform.app     | available | —              | —             | low    | 11     |
 | activist.app        | resell    | —              | —             | low    | 8      |
-| acuate.app          | available | $8.75          | $14.93        | low    | 6      |
 | adaptogen.app       | available | $10.99         | $16.99        | low    | 9      |
 | ade.app             | resell    | —              | —             | low    | 3      |
 | adjectives.app      | available | $10.99         | $16.99        | low    | 10     |
@@ -60,6 +57,9 @@ The first 20 names of the file in alphabetical order.
 | adventurize.app     | available | $10.99         | $16.99        | low    | 11     |
 | adversity.app       | resell    | —              | —             | low    | 9      |
 | advocater.app       | available | $8.20          | $14.20        | low    | 9      |
+| aea.app             | resell    | —              | —             | low    | 3      |
+| aerogenic.app       | available | $7.48          | $22.98        | low    | 9      |
+| affecting.app       | available | $19.50         | $14.69        | low    | 9      |
 
 ## What is in the data
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 34,232 names in the live list today.
+- The files hold 1,000 rows of the 37,367 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
@@ -118,6 +118,7 @@ One-word domains by ending:
 - [.now](https://github.com/UniqueDomains/now-oneword-domains), [page](https://unique.domains/tld/now?utm_source=github&utm_medium=referral&utm_campaign=repo_app_oneword_domains&utm_content=related_tld_page)
 - [.org](https://github.com/UniqueDomains/org-oneword-domains), [page](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_app_oneword_domains&utm_content=related_tld_page)
 - [.sh](https://github.com/UniqueDomains/sh-oneword-domains), [page](https://unique.domains/tld/sh?utm_source=github&utm_medium=referral&utm_campaign=repo_app_oneword_domains&utm_content=related_tld_page)
+- [.si](https://github.com/UniqueDomains/si-oneword-domains), [page](https://unique.domains/tld/si?utm_source=github&utm_medium=referral&utm_campaign=repo_app_oneword_domains&utm_content=related_tld_page)
 - [.to](https://github.com/UniqueDomains/to-oneword-domains), [page](https://unique.domains/tld/to?utm_source=github&utm_medium=referral&utm_campaign=repo_app_oneword_domains&utm_content=related_tld_page)
 - [.tv](https://github.com/UniqueDomains/tv-oneword-domains), [page](https://unique.domains/tld/tv?utm_source=github&utm_medium=referral&utm_campaign=repo_app_oneword_domains&utm_content=related_tld_page)
 - [.uk](https://github.com/UniqueDomains/uk-oneword-domains), [page](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_app_oneword_domains&utm_content=related_tld_page)
