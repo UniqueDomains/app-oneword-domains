@@ -1,14 +1,14 @@
-# 54,617 Available One-Word .app Domains
+# 57,613 Available One-Word .app Domains
 
-54,617 one-word .app names are free to register today, from $7.99 the first year at GoDaddy. Renewal there $19.99, three times the first year. 98 .app sales in the last 12 months, median $1,488.
+57,613 one-word .app names are free to register today, from $7.99 the first year at GoDaddy. Renewal there $19.99, three times the first year. 99 .app sales in the last 12 months, median $1,488.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/app?utm_source=github&utm_medium=referral&utm_campaign=repo_app_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 54,617 names at unique.domains/tld/app](https://unique.domains/tld/app?utm_source=github&utm_medium=referral&utm_campaign=repo_app_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/app-oneword-domains/raw/main/app.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/app-oneword-domains/raw/main/app.json) • [.com list (5,574 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (47,469 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/app-oneword-domains/stargazers)
+**[See all 57,613 names at unique.domains/tld/app](https://unique.domains/tld/app?utm_source=github&utm_medium=referral&utm_campaign=repo_app_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/app-oneword-domains/raw/main/app.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/app-oneword-domains/raw/main/app.json) • [.com list (6,376 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (50,584 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/app-oneword-domains/stargazers)
 
 **How many one-word .app domains are still available?**
 
-54,617 of the 108,196 .app names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+57,613 of the 111,518 .app names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .app domain cost?**
 
@@ -16,7 +16,7 @@ GoDaddy is the cheapest first year today at $7.99, and renews at $19.99.
 
 **What do .app domains sell for?**
 
-98 .app sales in the last 12 months, median $1,488.
+99 .app sales in the last 12 months, median $1,488.
 
 ## Download
 
@@ -44,22 +44,22 @@ The first 20 names of the file in alphabetical order.
 | abidden.app         | available | —              | —             | low    | 7      |
 | abier.app           | available | —              | —             | low    | 5      |
 | abiogenetically.app | available | —              | —             | high   | 15     |
-| abounded.app        | available | —              | —             | low    | 8      |
 | absorbents.app      | available | —              | —             | low    | 10     |
+| accessorial.app     | available | $10.98         | $22.98        | low    | 11     |
 | acinetiform.app     | available | —              | —             | low    | 11     |
 | activist.app        | resell    | —              | —             | low    | 8      |
-| adaptogen.app       | available | $10.99         | $16.99        | low    | 9      |
+| adaptometer.app     | available | $8.48          | $14.69        | low    | 11     |
 | ade.app             | resell    | —              | —             | low    | 3      |
 | adjectives.app      | available | $10.99         | $16.99        | low    | 10     |
 | adjust.app          | resell    | —              | —             | low    | 6      |
+| advene.app          | available | $8.48          | $14.69        | low    | 6      |
 | adventurize.app     | available | $10.99         | $16.99        | low    | 11     |
 | adversity.app       | resell    | —              | —             | low    | 9      |
 | advocater.app       | available | $8.20          | $14.20        | low    | 9      |
 | aea.app             | resell    | —              | —             | low    | 3      |
-| aerogenic.app       | available | $7.48          | $22.98        | low    | 9      |
 | affecting.app       | available | $19.50         | $14.69        | low    | 9      |
-| afforests.app       | available | —              | —             | low    | 9      |
 | afterfeather.app    | available | $19.50         | —             | low    | 12     |
+| aggrotech.app       | available | $19.50         | —             | low    | 9      |
 
 ## What is in the data
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 40,684 names in the live list today.
+- The files hold 1,000 rows of the 43,843 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
