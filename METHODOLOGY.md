@@ -4,7 +4,7 @@
 
 This repository is the public extract of the page at `https://unique.domains/tld/app`.
 
-- The files hold 1,000 rows of the 59,429 names in the live list.
+- The files hold 1,000 rows of the 75,952 names in the live list.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
