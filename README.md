@@ -1,14 +1,14 @@
-# 96,290 Available One-Word .app Domains
+# 100,180 Available One-Word .app Domains
 
-96,290 one-word .app names are free to register today, from $7.99 the first year at GoDaddy. Renewal there $19.99, three times the first year. 99 .app sales in the last 12 months, median $1,500.
+100,180 one-word .app names are free to register today, from $7.99 the first year at GoDaddy. Renewal there $19.99, three times the first year. 99 .app sales in the last 12 months, median $1,500.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/app?utm_source=github&utm_medium=referral&utm_campaign=repo_app_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 96,290 names at unique.domains/tld/app](https://unique.domains/tld/app?utm_source=github&utm_medium=referral&utm_campaign=repo_app_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/app-oneword-domains/raw/main/app.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/app-oneword-domains/raw/main/app.json) • [.com list (17,845 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (88,493 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (28,824)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/app-oneword-domains/stargazers)
+**[See all 100,180 names at unique.domains/tld/app](https://unique.domains/tld/app?utm_source=github&utm_medium=referral&utm_campaign=repo_app_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/app-oneword-domains/raw/main/app.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/app-oneword-domains/raw/main/app.json) • [.com list (19,913 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (92,404 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (29,779)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/app-oneword-domains/stargazers)
 
 **How many one-word .app domains are still available?**
 
-96,290 of the 153,518 .app names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+100,180 of the 157,509 .app names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .app domain cost?**
 
